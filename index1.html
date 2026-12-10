@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Junnel Aguilar | Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Figtree:wght@400;500;600&family=Share+Tech+Mono&display=swap">
+<link rel="stylesheet" href="style1.css">
+</head>
+<body>
+<div id="progress"></div><div id="glow"></div>
+<div id="wipe" aria-hidden="true"><i></i><i></i></div>
+
+<header>
+  <a class="logo" href="#home"><i></i>Junnel Aguilar</a>
+  <nav aria-label="Main">
+    <a href="#home" data-p="home">Home</a>
+    <a href="#about" data-p="about">About</a>
+    <a href="#projects" data-p="projects">Projects</a>
+    <a href="#contact" data-p="contact">Contact</a>
+  </nav>
+  <div class="right"><button id="theme" aria-label="Toggle theme">◐</button></div>
+</header>
+
+<main>
+<!-- HOME section ni -->
+<section class="page" id="home">
+  <div class="hero">
+    <div>
+      <span class="hello"><b>👋</b> Hi, I'm Junnel Aguilar</span>
+      <h1><span>I design and</span><span class="l2">build the web.</span></h1>
+      <p class="type" id="type"></p>
+      <p class="lead">I'm a second-year IT student. I build websites with HTML, CSS and JavaScript.</p>
+      <div class="btns">
+        <a class="btn p" href="#projects">See my work</a>
+        <a class="btn s" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="orb"><div class="a"></div><div class="b"></div><span aria-hidden="true">JA</span><img src="profile.jpg" alt="Portrait of Junnel Aguilar" onerror="this.remove()"><em>Second Year IT student</em></div>
+  </div>
+  <div class="stats">
+    <div><b data-n="6">0</b><small>Months of experience</small></div>
+    <div><b data-n="1">0</b><small>Projects shipped</small></div>
+    <div><b data-n="1">0</b><small>Happy clients</small></div>
+  </div>
+</section>
+
+<!-- ABOUT section ni -->
+<section class="page" id="about">
+  <h2 class="rv">About me</h2>
+  <div class="about">
+    <div class="rv">
+      <p>I'm Junnel, a designer who codes. I started out sketching interfaces on paper and now I turn them into working products that people enjoy using.</p>
+      <p>I care about clear layouts, quick load times and small details that make a page feel alive. When I'm not working, I play MOBA games and learn Korean (annyeonghaseyo).</p>
+      <div class="tl">
+        <div><b>Front-end Developer</b><br><small>UNM · 2025 - Now</small></div>
+        <div><b>BS in Information Technology</b><br><small>University of Northwestern Mindanao · 2025 - 2029</small></div>
+      </div>
+    </div>
+    <div class="rv">
+      <div class="skill"><div><span>UI / UX design</span><span>20%</span></div><div class="bar"><i data-w="20"></i></div></div>
+      <div class="skill"><div><span>HTML &amp; CSS</span><span>30%</span></div><div class="bar"><i data-w="30"></i></div></div>
+      <div class="skill"><div><span>JavaScript</span><span>40%</span></div><div class="bar"><i data-w="40"></i></div></div>
+      <div class="skill"><div><span>React</span><span>1%</span></div><div class="bar"><i data-w="1"></i></div></div>
+      <div class="skill"><div><span>Motion &amp; animation</span><span>5%</span></div><div class="bar"><i data-w="5"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- projects section ni -->
+<section class="page" id="projects">
+  <h2 class="rv">Project</h2>
+  <button class="project rv" id="openCalc" aria-haspopup="dialog">
+    <span class="preview" aria-hidden="true">
+      <span class="mini">
+        <span class="mini-screen"><small>12 x 8</small>96</span>
+        <span class="mini-keys"><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i></span>
+      </span>
+    </span>
+    <span class="info">
+      <h3>Hex Calculator</h3>
+      <p>A calculator with honeycomb keys. It keeps a history of your sums, shows a live preview as you type, and works with your keyboard too.</p>
+      <span class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></span>
+      <span class="btn p">Open calculator</span>
+    </span>
+  </button>
+</section>
+
+<!-- contact information ni diria -->
+<section class="page" id="contact">
+  <h2 class="rv">Let's work together</h2>
+  <div class="contact">
+    <div class="rv">
+      <p style="color:var(--muted);margin-bottom:22px">Have a project in mind? Send me a message and I'll reply within two days.</p>
+      <div class="links">
+        <a href="mailto:junnel.aguilar@nmsc.edu.ph"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 7 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>junnel.aguilar@nmsc.edu.ph</a>
+        <a href="https://github.com/junnelaguilar"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.300-1.200 3.300-1.200.6 1.700.2 2.900.1 3.200.8.8 1.200 1.900 1.200 3.200 0 4.600-2.800 5.600-5.500 5.900.4.400.8 1.100.8 2.200v3.300c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></span>Github/Condoriano1968</a>
+        <a href="https://www.instagram.com/this_is_hakiru/"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.500" cy="6.500" r="1.300" fill="currentColor"/></svg></span>this_is_hakiru</a>
+        <a href="https://www.facebook.com/condoriano69"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M14 8.500V7c0-.700.200-1 1-1h2V3h-2.800C11.300 3 10 4.700 10 7v1.500H8V12h2v9h4v-9h2.700l.4-3.500z"/></svg></span> Junnel Aguilar</a>
+      </div>
+    </div>
+    <form class="rv" id="form">
+      <input id="fn" placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <textarea placeholder="Tell me about your project" required></textarea>
+      <button class="btn p" type="submit">Send message</button>
+      <div id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Junnel Aguilar. All rights reserved.</footer>
+<button id="top" aria-label="Back to top">↑</button>
+
+<!-- diria nag handle sa calculator -->
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="Hex Calculator" hidden>
+  <div class="modal-bg" data-close></div>
+  <div class="stage">
+    <div class="calc" id="calc">
+      <div class="calc-top">
+        <span class="brand">Junnel<b> Hex Calc</b></span>
+        <span class="solar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <button class="x" data-close aria-label="Close calculator">✕</button>
+      </div>
+      <div class="screen" id="screen">
+        <div class="expr" id="expr" aria-live="off">0</div>
+        <div class="result" id="result" aria-live="polite"></div>
+      </div>
+      <div class="keys" id="keys">
+        <div class="row">
+          <button data-k="clear" class="fn">AC</button><button data-k="back" class="fn">⌫</button><button data-k="%" class="fn">%</button><button data-k="÷" class="op">÷</button>
+        </div>
+        <div class="row">
+          <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button><button data-k="×" class="op">×</button>
+        </div>
+        <div class="row">
+          <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button><button data-k="−" class="op">−</button>
+        </div>
+        <div class="row">
+          <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button><button data-k="+" class="op">+</button>
+        </div>
+        <div class="row">
+          <button data-k="(" class="fn">(</button><button data-k="0">0</button><button data-k=".">.</button><button data-k=")" class="fn">)</button>
+        </div>
+        <div class="row last"><button data-k="=" class="eq">=</button></div>
+      </div>
+    </div>
+    <aside class="history">
+      <div class="h-head"><b>History</b><button id="clearHist">Clear</button></div>
+      <ul id="histList"><li class="empty">Your calculations will show up here. Click one to reuse it.</li></ul>
+    </aside>
+  </div>
+</div>
+
+<script src="script1.js"></script>
+</body>
+</html>
